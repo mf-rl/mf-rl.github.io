@@ -6,13 +6,22 @@
     <title>Mauricio Ramirez L. - Software Developer Portfolio</title>
     <meta name="description" content="Software Developer with experience in .NET, Java, and microservices architectures">
     <meta name="keywords" content="Software Developer, .NET, Java, C#, Microservices, Azure, Full Stack Developer">
-    
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mauricio Ramirez L. - Software Developer Portfolio">
+    <meta property="og:description" content="Backend-focused Software Engineer specializing in .NET, Java, microservices, and cloud solutions.">
+    <meta property="og:image" content="https://mf-rl.github.io/assets/img/profile-img.jpg">
+    <meta property="og:url" content="https://mf-rl.github.io/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="theme-color" content="#0f172a">
+
     <!-- Favicons -->
     <link href="assets/img/favicon.png" rel="icon">
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-    
+
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
     
     <!-- Bootstrap Icons -->
     <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
@@ -292,21 +301,72 @@
             <div class="projects-filter">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="csharp">C#</button>
-                <button class="filter-btn" data-filter="javascript">JavaScript</button>
-                <button class="filter-btn" data-filter="web">Web</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="security">Security</button>
+                <button class="filter-btn" data-filter="cloud">Cloud</button>
             </div>
 
             <div class="projects-grid">
+                <div class="project-card" data-category="python ai">
+                    <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">Python</span>
+                        <div class="project-overlay">
+                            <i class="bx bx-brain"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>LLM</span>
+                            <span class="star">⭐3</span>
+                        </div>
+                        <h3>Empneon</h3>
+                        <p>Game-agnostic cognitive runtime for persistent AI characters, with episodic memory, grounded actions, and resource-aware LLM reasoning.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mf-rl/Empneon" target="_blank">
+                                <i class="bx bxl-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="project-card" data-category="csharp">
                     <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">C#</span>
                         <div class="project-overlay">
-                            <i class="bx bx-code-block"></i>
+                            <i class="bx bx-folder-open"></i>
                         </div>
                     </div>
                     <div class="project-content">
                         <div class="project-tags">
                             <span>C#</span>
-                            <span>Design Patterns</span>
+                            <span>DDD</span>
+                            <span>Clean Architecture</span>
+                        </div>
+                        <h3>FN.FileManagement</h3>
+                        <p>.NET solution demonstrating N-Tier/Clean Architecture with Domain-Driven Design principles for file upload and management operations.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mf-rl/FN.FileManagement" target="_blank">
+                                <i class="bx bxl-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="csharp">
+                    <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">C#</span>
+                        <div class="project-overlay">
+                            <i class="bx bx-list-check"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>C#</span>
+                            <span>Design Principles</span>
                         </div>
                         <h3>SOLID Principles Demo</h3>
                         <p>Side-by-side C# examples demonstrating correct and incorrect applications of the SOLID principles.</p>
@@ -318,8 +378,80 @@
                     </div>
                 </div>
 
+                <div class="project-card" data-category="python">
+                    <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">Python</span>
+                        <div class="project-overlay">
+                            <i class="bx bx-package"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Automation</span>
+                            <span class="star">⭐2</span>
+                        </div>
+                        <h3>Mod Management Tools</h3>
+                        <p>A small set of Python utilities to organize mod files, operating directly on local folders.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mf-rl/mod_management_tools" target="_blank">
+                                <i class="bx bxl-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python security">
+                    <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">Python</span>
+                        <div class="project-overlay">
+                            <i class="bx bx-network-chart"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Networking</span>
+                            <span>Security</span>
+                        </div>
+                        <h3>Simple Port Scanner</h3>
+                        <p>A basic Python port scanner built as a learning project to understand how port scanning works.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mf-rl/SimplePortScanner" target="_blank">
+                                <i class="bx bxl-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="python security">
+                    <div class="project-image">
+                        <span class="project-badge">★ Pinned</span>
+                        <span class="project-lang">Python</span>
+                        <div class="project-overlay">
+                            <i class="bx bx-key"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Security</span>
+                        </div>
+                        <h3>Simple Keylogger</h3>
+                        <p>Keylogger in Python demonstrating keyboard event monitoring, event-driven programming, and real-time key capture.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/mf-rl/SimpleKeylogger" target="_blank">
+                                <i class="bx bxl-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
                 <div class="project-card" data-category="csharp">
                     <div class="project-image">
+                        <span class="project-lang">C#</span>
                         <div class="project-overlay">
                             <i class="bx bx-grid-alt"></i>
                         </div>
@@ -327,7 +459,7 @@
                     <div class="project-content">
                         <div class="project-tags">
                             <span>C#</span>
-                            <span>Patterns</span>
+                            <span>Design Patterns</span>
                         </div>
                         <h3>Design Patterns Demo</h3>
                         <p>Practical examples of all 23 classic design patterns implemented in C#.</p>
@@ -339,30 +471,9 @@
                     </div>
                 </div>
 
-                <div class="project-card" data-category="csharp web">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <i class="bx bx-window-alt"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>Angular</span>
-                            <span>.NET Core</span>
-                            <span>DDD</span>
-                        </div>
-                        <h3>Angular File Manager</h3>
-                        <p>Web application with Angular frontend with file upload/download functionality.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mf-rl/FN.FileManagement.Web" target="_blank">
-                                <i class="bx bxl-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
                 <div class="project-card" data-category="csharp">
                     <div class="project-image">
+                        <span class="project-lang">C#</span>
                         <div class="project-overlay">
                             <i class="bx bx-data"></i>
                         </div>
@@ -383,52 +494,33 @@
                     </div>
                 </div>
 
-                <div class="project-card" data-category="javascript">
+                <div class="project-card" data-category="csharp security">
                     <div class="project-image">
+                        <span class="project-lang">C#</span>
                         <div class="project-overlay">
-                            <i class="bx bxl-nodejs"></i>
+                            <i class="bx bx-lock-alt"></i>
                         </div>
                     </div>
                     <div class="project-content">
                         <div class="project-tags">
-                            <span>Node.js</span>
-                            <span>Docker</span>
-                            <span>CI/CD</span>
+                            <span>C#</span>
+                            <span>Tor</span>
+                            <span>Security</span>
+                            <span class="star">⭐2</span>
                         </div>
-                        <h3>Bot Name Generator</h3>
-                        <p>API with GitHub Actions for CI/CD. Generates bot names dynamically.</p>
+                        <h3>Tor File Download</h3>
+                        <p>Console app to batch download files from onion links using a Tor connection.</p>
                         <div class="project-links">
-                            <a href="https://github.com/mf-rl/bot-name-generator" target="_blank">
+                            <a href="https://github.com/mf-rl/TorFileDownload" target="_blank">
                                 <i class="bx bxl-github"></i> View Code
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <div class="project-card" data-category="javascript">
+                <div class="project-card" data-category="javascript cloud">
                     <div class="project-image">
-                        <div class="project-overlay">
-                            <i class="bx bx-bot"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>Node.js</span>
-                            <span>Docker</span>
-                            <span>Gaming</span>
-                        </div>
-                        <h3>Minecraft Bots</h3>
-                        <p>Minecraft bots built with Node.js using Mineflayer library and containerized with Docker.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mf-rl/mc-bots" target="_blank">
-                                <i class="bx bxl-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="javascript">
-                    <div class="project-image">
+                        <span class="project-lang">JavaScript</span>
                         <div class="project-overlay">
                             <i class="bx bxl-google-cloud"></i>
                         </div>
@@ -448,51 +540,13 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="project-card" data-category="csharp">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <i class="bx bx-download"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>C#</span>
-                            <span>Security</span>
-                            <span class="star">⭐2</span>
-                        </div>
-                        <h3>Tor File Download</h3>
-                        <p>Console app to batch download files from onion links using a Tor connection.</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mf-rl/TorFileDownload" target="_blank">
-                                <i class="bx bxl-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card" data-category="web">
-                    <div class="project-image">
-                        <div class="project-overlay">
-                            <i class="bx bxl-angular"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-tags">
-                            <span>Angular</span>
-                            <span>TypeScript</span>
-                            <span>Web API</span>
-                        </div>
-                        <h3>File Management API</h3>
-                        <p>.NET solution demonstrating N-Tier/Clean Architecture with Domain-Driven Design (DDD) principles for file upload and management operations</p>
-                        <div class="project-links">
-                            <a href="https://github.com/mf-rl/FN.FileManagement" target="_blank">
-                                <i class="bx bxl-github"></i> View Code
-                            </a>
-                        </div>
-                    </div>
-                </div>
             </div>
+
+            <p class="projects-more">
+                <a href="https://github.com/mf-rl?tab=repositories" target="_blank">
+                    View all repositories on GitHub <i class="bx bx-right-arrow-alt"></i>
+                </a>
+            </p>
         </div>
     </section>
 
