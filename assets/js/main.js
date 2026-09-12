@@ -79,11 +79,11 @@
     
     if (typedTextElement) {
         const texts = [
-            'Software Engineer',
-            '.NET Developer',
-            'Java Developer',
-            'Back-End Developer',
-            'InfoSec Enthusiast'
+            'Back-End Software Engineer',
+            '.NET & Java Developer',
+            'Microservices Architect',
+            'AI-Augmented Developer',
+            'InfoSec Explorer'
         ];
         
         let textIndex = 0;
