@@ -14,14 +14,14 @@
     <meta property="og:image" content="https://mf-rl.github.io/assets/img/profile-img.jpg">
     <meta property="og:url" content="https://mf-rl.github.io/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#060607">
 
     <!-- Favicons -->
     <link href="assets/img/favicon.png" rel="icon">
     <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- Bootstrap Icons -->
     <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
@@ -34,19 +34,19 @@
     <!-- Navigation -->
     <nav class="navbar">
         <div class="nav-container">
-            <a href="#" class="nav-logo">MF-RL</a>
+            <a href="#" class="nav-logo">&lt;mf-rl<span class="nav-logo-slash">/</span>&gt;</a>
             <button class="nav-toggle" id="navToggle">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
             <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link active">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#home" class="nav-link active">home</a></li>
+                <li><a href="#about" class="nav-link">about</a></li>
+                <li><a href="#skills" class="nav-link">skills</a></li>
+                <li><a href="#experience" class="nav-link">experience</a></li>
+                <li><a href="#projects" class="nav-link">projects</a></li>
+                <li><a href="#contact" class="nav-link">contact</a></li>
             </ul>
         </div>
     </nav>
@@ -54,39 +54,58 @@
     <!-- Hero Section -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <div class="hero-text">
-                <span class="hero-greeting">Hi, I'm</span>
-                <h1 class="hero-name">Mauricio Ramirez L.</h1>
-                <div class="hero-title">
-                    <span class="typing-text">Software Engineer</span>
+            <div class="term-window term-main">
+                <div class="term-titlebar">
+                    <span class="window-dot dot-red"></span>
+                    <span class="window-dot dot-yellow"></span>
+                    <span class="window-dot dot-green"></span>
+                    <span class="window-filename">bash — guest@mf-rl</span>
                 </div>
-                <p class="hero-description">
-                    Back-End Software Engineer with 10+ years building distributed systems for finance and retail.
-                    I specialize in .NET, microservices, and cloud architectures — and use AI coding agents daily
-                    to ship faster without cutting corners.
-                </p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                    <a href="#projects" class="btn btn-secondary">View Projects</a>
-                </div>
-                <div class="hero-social">
-                    <a href="https://github.com/mf-rl" target="_blank" aria-label="GitHub">
-                        <i class="bx bxl-github"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/mauricioramirezrl/" target="_blank" aria-label="LinkedIn">
-                        <i class="bx bxl-linkedin"></i>
-                    </a>
-                    <a href="mailto:mf.ramirezl@gmail.com" aria-label="Email">
-                        <i class="bx bx-envelope"></i>
-                    </a>
-                    <a href="https://wa.me/51949807125" target="_blank" aria-label="WhatsApp">
-                        <i class="bx bxl-whatsapp"></i>
-                    </a>
+                <div class="term-body hero-text">
+                    <p class="term-line"><span class="term-prompt">guest@mf-rl</span><span class="term-path">:~$</span> whoami</p>
+                    <h1 class="hero-name">Mauricio Ramirez L.</h1>
+                    <p class="term-line"><span class="term-prompt">guest@mf-rl</span><span class="term-path">:~$</span> cat role.txt</p>
+                    <div class="hero-title">
+                        <span class="prompt-out">&gt;</span>
+                        <span class="typing-text">Software Engineer</span>
+                    </div>
+                    <p class="term-line"><span class="term-prompt">guest@mf-rl</span><span class="term-path">:~$</span> cat summary.txt</p>
+                    <p class="hero-description">
+                        Back-End Software Engineer with 10+ years building distributed systems for finance and retail.
+                        I specialize in .NET, microservices, and cloud architectures — and use AI coding agents daily
+                        to ship faster without cutting corners.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">get_in_touch</a>
+                        <a href="#projects" class="btn btn-secondary">view_projects</a>
+                    </div>
+                    <div class="hero-social">
+                        <a href="https://github.com/mf-rl" target="_blank" aria-label="GitHub">
+                            <i class="bx bxl-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/mauricioramirezrl/" target="_blank" aria-label="LinkedIn">
+                            <i class="bx bxl-linkedin"></i>
+                        </a>
+                        <a href="mailto:mf.ramirezl@gmail.com" aria-label="Email">
+                            <i class="bx bx-envelope"></i>
+                        </a>
+                        <a href="https://wa.me/51949807125" target="_blank" aria-label="WhatsApp">
+                            <i class="bx bxl-whatsapp"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
             <div class="hero-image">
-                <div class="image-wrapper">
-                    <img src="assets/img/profile-img.jpg" alt="Mauricio Ramirez L.">
+                <div class="hero-window">
+                    <div class="window-titlebar">
+                        <span class="window-dot dot-red"></span>
+                        <span class="window-dot dot-yellow"></span>
+                        <span class="window-dot dot-green"></span>
+                        <span class="window-filename">profile.jpg</span>
+                    </div>
+                    <div class="image-wrapper">
+                        <img src="assets/img/profile-img.jpg" alt="Mauricio Ramirez L.">
+                    </div>
                 </div>
             </div>
         </div>
@@ -106,74 +125,226 @@
             </div>
             <div class="about-content">
                 <div class="about-text">
-                    <h3>Software Engineer | Back-End Developer</h3>
-                    <p>
-                        Backend-focused software engineer with 10+ years building and maintaining systems for the
-                        finance and retail industries. I primarily work with .NET and Java, developing REST APIs,
-                        microservices, and integrations with an emphasis on reliability, maintainability,
-                        observability, and performance.
-                    </p>
-                    <p>
-                        I enjoy simplifying complex systems, modernizing existing applications, improving development
-                        workflows, and investigating production issues. I also integrate AI coding agents — Claude,
-                        GitHub Copilot, and OpenAI Codex — into daily development to accelerate delivery and
-                        strengthen code review, and work to bring that practice to the teams I'm part of.
-                    </p>
-                    <p>
-                        Outside of work, I build personal projects and keep developing my knowledge of application
-                        security, Linux, cloud infrastructure, and local AI systems — exploring challenges on
-                        TryHackMe and running local LLMs with Ollama and LM Studio.
-                    </p>
+                    <div class="term-window">
+                        <div class="term-titlebar">
+                            <span class="window-dot dot-red"></span>
+                            <span class="window-dot dot-yellow"></span>
+                            <span class="window-dot dot-green"></span>
+                            <span class="window-filename">about.md</span>
+                        </div>
+                        <div class="term-body">
+                            <h3>Software Engineer | Back-End Developer</h3>
+                            <p>
+                                Backend-focused software engineer with 10+ years building and maintaining systems for the
+                                finance and retail industries. I primarily work with .NET and Java, developing REST APIs,
+                                microservices, and integrations with an emphasis on reliability, maintainability,
+                                observability, and performance.
+                            </p>
+                            <p>
+                                I enjoy simplifying complex systems, modernizing existing applications, improving development
+                                workflows, and investigating production issues. I also integrate AI coding agents — Claude,
+                                GitHub Copilot, and OpenAI Codex — into daily development to accelerate delivery and
+                                strengthen code review, and work to bring that practice to the teams I'm part of.
+                            </p>
+                            <p>
+                                Outside of work, I build personal projects and keep developing my knowledge of application
+                                security, Linux, cloud infrastructure, and local AI systems — exploring challenges on
+                                TryHackMe and running local LLMs with Ollama and LM Studio.
+                            </p>
+                        </div>
+                    </div>
 
                     <div class="stats-grid">
                         <div class="stat-card">
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Years Experience</div>
+                            <span class="stat-key">years_experience</span>
+                            <span class="stat-number">10+</span>
                         </div>
                         <div class="stat-card">
-                            <div class="stat-number">50+</div>
-                            <div class="stat-label">Projects Delivered</div>
+                            <span class="stat-key">projects_delivered</span>
+                            <span class="stat-number">50+</span>
                         </div>
                         <div class="stat-card">
-                            <div class="stat-number">9</div>
-                            <div class="stat-label">Companies</div>
+                            <span class="stat-key">companies</span>
+                            <span class="stat-number">9</span>
                         </div>
                         <div class="stat-card">
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Technologies</div>
+                            <span class="stat-key">technologies</span>
+                            <span class="stat-number">10+</span>
                         </div>
                     </div>
                 </div>
                 <div class="about-details">
-                    <h4>Technical Expertise</h4>
-                    <div class="tech-categories">
-                        <div class="tech-category">
-                            <h5><i class="bi bi-code-square"></i> Programming</h5>
-                            <p>C#, VB.NET, Java, SQL, T-SQL, Python, JavaScript, TypeScript</p>
+                    <div class="code-viewer">
+                        <div class="term-titlebar">
+                            <span class="window-dot dot-red"></span>
+                            <span class="window-dot dot-yellow"></span>
+                            <span class="window-dot dot-green"></span>
+                            <span class="window-filename">stack.yaml</span>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bi bi-layers"></i> Frameworks</h5>
-                            <p>.NET Framework, .NET Core, ASP.NET MVC/Web API, Spring Boot, JBoss Fuse, Red Hat BRMS</p>
+                        <div class="code-body">
+                            <div class="tech-category code-line"><span class="code-key">programming:</span> <span class="code-val">C#, VB.NET, Java, SQL, T-SQL, Python, JavaScript, TypeScript</span></div>
+                            <div class="tech-category code-line"><span class="code-key">frameworks:</span> <span class="code-val">.NET Framework, .NET Core, ASP.NET MVC/Web API, Spring Boot, JBoss Fuse, Red Hat BRMS</span></div>
+                            <div class="tech-category code-line"><span class="code-key">ai_tools:</span> <span class="code-val">Claude, GitHub Copilot, OpenAI Codex — AI-assisted review &amp; generation</span></div>
+                            <div class="tech-category code-line"><span class="code-key">frontend:</span> <span class="code-val">Angular, HTML5, CSS3, Bootstrap</span></div>
+                            <div class="tech-category code-line"><span class="code-key">databases:</span> <span class="code-val">SQL Server, MySQL, PostgreSQL, MongoDB, SQLite</span></div>
+                            <div class="tech-category code-line"><span class="code-key">cloud:</span> <span class="code-val">Microsoft Azure, AWS</span></div>
+                            <div class="tech-category code-line"><span class="code-key">devops:</span> <span class="code-val">Git, GitHub, Jenkins, GitHub Actions, ArgoCD, SonarQube, Docker, Kubernetes, RabbitMQ</span></div>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bx bx-bot"></i> AI-Assisted Development</h5>
-                            <p>Claude, GitHub Copilot, OpenAI Codex, AI-assisted code review &amp; generation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">My Expertise</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>.NET Development</h3>
+                    <p>Full-stack development using .NET Framework, .NET Core, ASP.NET MVC, and Web APIs. Building scalable, maintainable enterprise applications.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>C# / .NET</span>
+                                <span>95%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 95%"></div>
+                            </div>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bi bi-palette"></i> Front-End</h5>
-                            <p>Angular, HTML5, CSS3, Bootstrap</p>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Java Development</h3>
+                    <p>Building robust microservices with Java, JBoss Fuse, and Red Hat BRMS. Experience with enterprise integration patterns.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Java</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 85%"></div>
+                            </div>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bx bx-data"></i> Databases</h5>
-                            <p>SQL Server, MySQL, PostgreSQL, MongoDB, SQLite</p>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Database Solutions</h3>
+                    <p>Database design, optimization, and development with SQL Server, MySQL, PostgreSQL, and MongoDB.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>SQL / T-SQL</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 90%"></div>
+                            </div>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bi bi-cloud"></i> Cloud</h5>
-                            <p>Microsoft Azure, AWS</p>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <p>Modern web applications using Angular, TypeScript, HTML5, CSS3, and Bootstrap with responsive design.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Angular / TypeScript</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 80%"></div>
+                            </div>
                         </div>
-                        <div class="tech-category">
-                            <h5><i class="bi bi-gear"></i> DevOps</h5>
-                            <p>Git, GitHub, Jenkins, GitHub Actions, ArgoCD, SonarQube, Docker, Kubernetes, RabbitMQ</p>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Cloud Solutions</h3>
+                    <p>Microsoft Azure and AWS cloud services integration, migration, and deployment.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Azure / Cloud</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Microservices & API</h3>
+                    <p>Design and implementation of microservices using .NET, Java, and containerization with Docker/Kubernetes.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Microservices / REST APIs</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Containers</h3>
+                    <p>Containerization and orchestration using Docker and Kubernetes for scalable deployments.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>Docker / Kubernetes</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>DevOps & Automation</h3>
+                    <p>Implementation of CI/CD pipelines, automated testing, and code quality assurance.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>DevOps / CI/CD</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>AI-Assisted Development</h3>
+                    <p>Integrating AI coding agents (Claude, GitHub Copilot, OpenAI Codex) into daily development to accelerate implementation, debugging, and code review without cutting quality.</p>
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info">
+                                <span>AI Coding Agents</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="skill-progress">
+                                <div class="skill-fill" style="width: 85%"></div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -192,7 +363,7 @@
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Sep 2021 - Present</div>
+                    <div class="commit-meta"><span class="commit-hash">e7a1f2c</span><span class="timeline-date">Sep 2021 - Present</span></div>
                     <div class="timeline-content">
                         <h3>Senior Software Engineer (Back-End)</h3>
                         <h4>Bonzzu Inc. | Remote</h4>
@@ -216,7 +387,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Apr 2019 - Jun 2021</div>
+                    <div class="commit-meta"><span class="commit-hash">b48d310</span><span class="timeline-date">Apr 2019 - Jun 2021</span></div>
                     <div class="timeline-content">
                         <h3>Back-End Software Engineer</h3>
                         <h4>Sigcomt S.A.C. | Lima, Peru</h4>
@@ -236,7 +407,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">May 2018 - Apr 2019</div>
+                    <div class="commit-meta"><span class="commit-hash">c9e2a47</span><span class="timeline-date">May 2018 - Apr 2019</span></div>
                     <div class="timeline-content">
                         <h3>Software Engineer</h3>
                         <h4>Gestión y Sistemas S.A.C. | Lima, Peru</h4>
@@ -256,7 +427,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Mar 2016 - Apr 2018</div>
+                    <div class="commit-meta"><span class="commit-hash">f13b8d5</span><span class="timeline-date">Mar 2016 - Apr 2018</span></div>
                     <div class="timeline-content">
                         <h3>Software Engineer</h3>
                         <h4>César Vallejo University | Trujillo, Peru</h4>
@@ -275,7 +446,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">Feb 2015 - Jan 2016</div>
+                    <div class="commit-meta"><span class="commit-hash">a02c7e9</span><span class="timeline-date">Feb 2015 - Jan 2016</span></div>
                     <div class="timeline-content">
                         <h3>Software Developer</h3>
                         <h4>Indra | Lima, Peru</h4>
@@ -293,7 +464,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2013 - 2015</div>
+                    <div class="commit-meta"><span class="commit-hash">d5f4a11</span><span class="timeline-date">2013 - 2015</span></div>
                     <div class="timeline-content">
                         <h3>Software Engineer</h3>
                         <h4>Inexxo S.A.C. | Lima, Peru</h4>
@@ -303,7 +474,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2012 - 2013</div>
+                    <div class="commit-meta"><span class="commit-hash">88c3b02</span><span class="timeline-date">2012 - 2013</span></div>
                     <div class="timeline-content">
                         <h3>IT Assistant</h3>
                         <h4>Caja Municipal de Ica | Ica, Peru</h4>
@@ -313,7 +484,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2009 - 2011</div>
+                    <div class="commit-meta"><span class="commit-hash">3fa9e21</span><span class="timeline-date">2009 - 2011</span></div>
                     <div class="timeline-content">
                         <h3>Programmer Analyst</h3>
                         <h4>COM S.A. | Lima, Peru</h4>
@@ -323,7 +494,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2006 - 2008</div>
+                    <div class="commit-meta"><span class="commit-hash">71b0c58</span><span class="timeline-date">2006 - 2008</span></div>
                     <div class="timeline-content">
                         <h3>Analyst Developer</h3>
                         <h4>Cisesa Comunicaciones | Lima, Peru</h4>
@@ -333,7 +504,7 @@
 
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-date">2003</div>
+                    <div class="commit-meta"><span class="commit-hash">9d2f6a3</span><span class="timeline-date">2003</span></div>
                     <div class="timeline-content">
                         <h3>Bachelor's Degree in Systems Engineering</h3>
                         <h4>Universidad César Vallejo – Trujillo, Peru</h4>
@@ -353,11 +524,11 @@
             </div>
 
             <div class="projects-filter">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="csharp">C#</button>
-                <button class="filter-btn" data-filter="python">Python</button>
-                <button class="filter-btn" data-filter="security">Security</button>
-                <button class="filter-btn" data-filter="cloud">Cloud</button>
+                <button class="filter-btn active" data-filter="all">--all</button>
+                <button class="filter-btn" data-filter="csharp">--csharp</button>
+                <button class="filter-btn" data-filter="python">--python</button>
+                <button class="filter-btn" data-filter="security">--security</button>
+                <button class="filter-btn" data-filter="cloud">--cloud</button>
             </div>
 
             <div class="projects-grid">
@@ -604,189 +775,6 @@
         </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <div class="section-header">
-                <span class="section-tag">My Expertise</span>
-                <h2 class="section-title">Technical Skills</h2>
-            </div>
-
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-code-slash"></i>
-                    </div>
-                    <h3>.NET Development</h3>
-                    <p>Full-stack development using .NET Framework, .NET Core, ASP.NET MVC, and Web APIs. Building scalable, maintainable enterprise applications.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>C# / .NET</span>
-                                <span>95%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 95%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-cup-hot"></i>
-                    </div>
-                    <h3>Java Development</h3>
-                    <p>Building robust microservices with Java, JBoss Fuse, and Red Hat BRMS. Experience with enterprise integration patterns.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Java</span>
-                                <span>85%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 85%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bx bx-data"></i>
-                    </div>
-                    <h3>Database Solutions</h3>
-                    <p>Database design, optimization, and development with SQL Server, MySQL, PostgreSQL, and MongoDB.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>SQL / T-SQL</span>
-                                <span>90%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 90%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-window-stack"></i>
-                    </div>
-                    <h3>Web Development</h3>
-                    <p>Modern web applications using Angular, TypeScript, HTML5, CSS3, and Bootstrap with responsive design.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Angular / TypeScript</span>
-                                <span>80%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-cloud-arrow-up"></i>
-                    </div>
-                    <h3>Cloud Solutions</h3>
-                    <p>Microsoft Azure and AWS cloud services integration, migration, and deployment.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Azure / Cloud</span>
-                                <span>75%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 75%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-diagram-3"></i>
-                    </div>
-                    <h3>Microservices & API</h3>
-                    <p>Design and implementation of microservices using .NET, Java, and containerization with Docker/Kubernetes.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Microservices / REST APIs</span>
-                                <span>90%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 90%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-box-seam"></i>
-                    </div>
-                    <h3>Containers</h3>
-                    <p>Containerization and orchestration using Docker and Kubernetes for scalable deployments.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>Docker / Kubernetes</span>
-                                <span>70%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 70%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bi bi-gear"></i>
-                    </div>
-                    <h3>DevOps & Automation</h3>
-                    <p>Implementation of CI/CD pipelines, automated testing, and code quality assurance.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>DevOps / CI/CD</span>
-                                <span>80%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="bx bx-bot"></i>
-                    </div>
-                    <h3>AI-Assisted Development</h3>
-                    <p>Integrating AI coding agents (Claude, GitHub Copilot, OpenAI Codex) into daily development to accelerate implementation, debugging, and code review without cutting quality.</p>
-                    <div class="skill-bars">
-                        <div class="skill-bar">
-                            <div class="skill-info">
-                                <span>AI Coding Agents</span>
-                                <span>85%</span>
-                            </div>
-                            <div class="skill-progress">
-                                <div class="skill-fill" style="width: 85%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
@@ -865,7 +853,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <h3>MF-RL</h3>
+                    <h3>&lt;mf-rl/&gt;</h3>
                     <p>Software Engineer specializing in .NET, Java, and cloud solutions</p>
                 </div>
                 <div class="footer-links">
