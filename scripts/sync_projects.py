@@ -1,4 +1,5 @@
 import json
+import os
 from pathlib import Path
 from urllib.parse import quote, unquote, urlsplit
 from urllib.request import Request, urlopen
@@ -31,12 +32,16 @@ def main():
 
     for project in projects:
         api_url = repository_api_url(project["url"])
+        headers = {
+            "Accept": "application/vnd.github+json",
+            "User-Agent": "mf-rl-portfolio-project-sync",
+        }
+        token = os.environ.get("GITHUB_TOKEN")
+        if token:
+            headers["Authorization"] = f"Bearer {token}"
         request = Request(
             api_url,
-            headers={
-                "Accept": "application/vnd.github+json",
-                "User-Agent": "mf-rl-portfolio-project-sync",
-            },
+            headers=headers,
         )
         with urlopen(request, timeout=30) as response:
             repository = json.load(response)
