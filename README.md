@@ -75,8 +75,7 @@ mf-rl.github.io/
    ```
 
 2. **Open locally**
-   - Simply open `index.html` in your web browser
-   - Or use a local server:
+   - Run a local server so the project list can load from `projects.json`:
      ```bash
      # Using Python
      python -m http.server 8000
@@ -93,7 +92,8 @@ mf-rl.github.io/
 To customize this portfolio for your own use:
 
 1. **Update Personal Information**
-   - Edit `index.html` - Replace name, bio, experience, projects
+   - Edit `index.html` - Replace name, bio, experience, and contact links
+   - Edit `projects.json` - Add or remove cards; descriptions, languages, and stars sync daily
    - Update contact links and social media URLs
 
 2. **Modify Colors**

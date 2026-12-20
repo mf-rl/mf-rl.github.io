@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Empneon",
+    "description": "Game-agnostic cognitive runtime for persistent AI characters, with episodic memory, grounded actions, and resource-aware LLM reasoning.",
+    "url": "https://github.com/mf-rl/Empneon",
+    "language": "Python",
+    "categories": ["python", "ai"],
+    "tags": ["Python", "LLM"],
+    "stars": 3,
+    "pinned": true,
+    "icon": "bx-brain"
+  },
+  {
+    "name": "FN.FileManagement",
+    "description": ".NET solution demonstrating N-Tier/Clean Architecture with Domain-Driven Design principles for file upload and management operations.",
+    "url": "https://github.com/mf-rl/FN.FileManagement",
+    "language": "C#",
+    "categories": ["csharp"],
+    "tags": ["C#", "DDD", "Clean Architecture"],
+    "pinned": true,
+    "icon": "bx-folder-open"
+  },
+  {
+    "name": "SOLID Principles Demo",
+    "description": "Side-by-side C# examples demonstrating correct and incorrect applications of the SOLID principles.",
+    "url": "https://github.com/mf-rl/SOLID.Principles.Demo",
+    "language": "C#",
+    "categories": ["csharp"],
+    "tags": ["C#", "Design Principles"],
+    "pinned": true,
+    "icon": "bx-list-check"
+  },
+  {
+    "name": "Mod Management Tools",
+    "description": "A small set of Python utilities to organize mod files, operating directly on local folders.",
+    "url": "https://github.com/mf-rl/mod_management_tools",
+    "language": "Python",
+    "categories": ["python"],
+    "tags": ["Python", "Automation"],
+    "stars": 2,
+    "pinned": true,
+    "icon": "bx-package"
+  },
+  {
+    "name": "Simple Port Scanner",
+    "description": "A basic Python port scanner built as a learning project to understand how port scanning works.",
+    "url": "https://github.com/mf-rl/SimplePortScanner",
+    "language": "Python",
+    "categories": ["python", "security"],
+    "tags": ["Python", "Networking", "Security"],
+    "pinned": true,
+    "icon": "bx-network-chart"
+  },
+  {
+    "name": "Simple Keylogger",
+    "description": "Keylogger in Python demonstrating keyboard event monitoring, event-driven programming, and real-time key capture.",
+    "url": "https://github.com/mf-rl/SimpleKeylogger",
+    "language": "Python",
+    "categories": ["python", "security"],
+    "tags": ["Python", "Security"],
+    "pinned": true,
+    "icon": "bx-key"
+  },
+  {
+    "name": "Design Patterns Demo",
+    "description": "Practical examples of all 23 classic design patterns implemented in C#.",
+    "url": "https://github.com/mf-rl/Design.Patterns.Demo",
+    "language": "C#",
+    "categories": ["csharp"],
+    "tags": ["C#", "Design Patterns"],
+    "icon": "bx-grid-alt"
+  },
+  {
+    "name": "ONPE Scrapping",
+    "description": "Application to obtain data from Peru's presidential elections from ONPE's public website.",
+    "url": "https://github.com/mf-rl/ONPE_Scrapping",
+    "language": "C#",
+    "categories": ["csharp"],
+    "tags": ["C#", "Web Scraping"],
+    "stars": 1,
+    "icon": "bx-data"
+  },
+  {
+    "name": "Tor File Download",
+    "description": "Console app to batch download files from onion links using a Tor connection.",
+    "url": "https://github.com/mf-rl/TorFileDownload",
+    "language": "C#",
+    "categories": ["csharp", "security"],
+    "tags": ["C#", "Tor", "Security"],
+    "stars": 2,
+    "icon": "bx-lock-alt"
+  },
+  {
+    "name": "GCP Pub/Sub Consumer",
+    "description": "Google Cloud Pub/Sub consumer implementation in JavaScript.",
+    "url": "https://github.com/mf-rl/gcp-pub-sub-consumer",
+    "language": "JavaScript",
+    "categories": ["javascript", "cloud"],
+    "tags": ["JavaScript", "GCP", "Pub/Sub"],
+    "icon": "bxl-google-cloud"
+  }
+]

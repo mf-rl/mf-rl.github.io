@@ -122,19 +122,17 @@
 
     // ========== Project Filtering ==========
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
+    const projectsGrid = document.querySelector('.projects-grid');
 
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {
-            // Remove active class from all buttons
             filterButtons.forEach(btn => btn.classList.remove('active'));
-            // Add active class to clicked button
             button.classList.add('active');
 
             const filterValue = button.getAttribute('data-filter');
 
-            projectCards.forEach(card => {
-                const categories = card.getAttribute('data-category');
+            projectsGrid.querySelectorAll('.project-card').forEach(card => {
+                const categories = card.dataset.category.split(' ');
                 
                 if (filterValue === 'all' || categories.includes(filterValue)) {
                     card.style.display = 'flex';
@@ -176,6 +174,87 @@
         el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
         observer.observe(el);
     });
+
+    // ========== Load Projects ==========
+    function createProjectCard(project) {
+        const card = document.createElement('div');
+        card.className = 'project-card';
+        card.dataset.category = project.categories.join(' ');
+
+        const image = document.createElement('div');
+        image.className = 'project-image';
+        if (project.pinned) {
+            image.appendChild(createElement('span', 'project-badge', '★ Pinned'));
+        }
+        image.appendChild(createElement('span', 'project-lang', project.language));
+
+        const overlay = document.createElement('div');
+        overlay.className = 'project-overlay';
+        const icon = document.createElement('i');
+        icon.className = `bx ${project.icon}`;
+        overlay.appendChild(icon);
+        image.appendChild(overlay);
+
+        const content = document.createElement('div');
+        content.className = 'project-content';
+        const tags = document.createElement('div');
+        tags.className = 'project-tags';
+        project.tags.forEach(tag => tags.appendChild(createElement('span', '', tag)));
+        if (project.stars) {
+            tags.appendChild(createElement('span', 'star', `⭐${project.stars}`));
+        }
+        content.appendChild(tags);
+        content.appendChild(createElement('h3', '', project.name));
+        content.appendChild(createElement('p', '', project.description));
+
+        const links = document.createElement('div');
+        links.className = 'project-links';
+        const link = document.createElement('a');
+        const repositoryUrl = new URL(project.url);
+        if (repositoryUrl.protocol !== 'https:') {
+            throw new TypeError(`Project URL must use HTTPS: ${project.url}`);
+        }
+        link.href = repositoryUrl.href;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        const githubIcon = document.createElement('i');
+        githubIcon.className = 'bx bxl-github';
+        link.append(githubIcon, ' View Code');
+        links.appendChild(link);
+        content.appendChild(links);
+        card.append(image, content);
+        return card;
+    }
+
+    function createElement(tag, className, text) {
+        const element = document.createElement(tag);
+        if (className) element.className = className;
+        element.textContent = text;
+        return element;
+    }
+
+    async function loadProjects() {
+        try {
+            const response = await fetch('projects.json');
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const projects = await response.json();
+            if (!Array.isArray(projects)) throw new TypeError('projects.json must contain an array');
+
+            const cards = projects.map(createProjectCard);
+            projectsGrid.replaceChildren(...cards);
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        } catch (error) {
+            console.error('Failed to load projects:', error);
+            projectsGrid.textContent = 'Projects could not be loaded.';
+        }
+    }
+
+    loadProjects();
 
     // ========== Skill Bar Animation ==========
     const skillBars = document.querySelectorAll('.skill-fill');
